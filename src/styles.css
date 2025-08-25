@@ -1,0 +1,30 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Twitter-like palette */
+:root {
+  --primary: #1d9bf0;
+  --primary-hover: #1a8cd8;
+  --border: #e6ecf0;
+}
+.btn { @apply px-3 py-1.5 rounded-full border text-sm bg-white; border-color: var(--border); }
+.btn:hover { @apply bg-slate-50; }
+.btn-primary { @apply px-4 py-1.5 rounded-full text-white text-sm; background-color: var(--primary); }
+.btn-primary:hover { background-color: var(--primary-hover); }
+.input { @apply border rounded-full px-3 py-2 text-sm bg-white outline-none; border-color: var(--border); }
+.select { @apply border rounded-full px-3 py-2 text-sm bg-white; border-color: var(--border); }
+.card { @apply bg-white border rounded-2xl shadow-sm; border-color: var(--border); }
+.badge { @apply inline-flex items-center gap-1 px-2 py-0.5 text-xs rounded-full border bg-slate-50; border-color: var(--border); }
+.table { @apply w-full text-sm; }
+.th { @apply text-left text-slate-500 uppercase tracking-wide text-xs p-2 border-b; border-color: var(--border); }
+.td { @apply p-2 border-b; border-color: var(--border); }
+.toast { @apply fixed bottom-4 right-4 bg-slate-900 text-white px-4 py-2 rounded-lg shadow-lg; }
+header.topbar { @apply sticky top-0 z-10 bg-white; border-bottom: 1px solid var(--border); }
+nav .btn { @apply rounded-full; }
+
+
+/* Responsive helpers */
+@media (max-width: 640px){
+  .table-sm td, .table-sm th { @apply px-2 py-1 text-xs; }
+}
